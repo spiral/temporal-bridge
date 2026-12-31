@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.4.1](https://github.com/spiral/temporal-bridge/compare/3.4.0...3.4.1) (2026-12-31)
+
+
+### Code Refactoring
+
+* fix Psalm 7.60 issues ([#128](https://github.com/spiral/temporal-bridge/issues/128)) ([ebb30e8](https://github.com/spiral/temporal-bridge/commit/ebb30e87cde92a45718962c9affdbce95d893611))
+
 ## [3.4.0](https://github.com/spiral/temporal-bridge/compare/3.3.0...3.4.0) (2026-11-24)
 
 
