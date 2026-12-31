@@ -62,6 +62,9 @@ final class DeclarationLocator implements
         }
     }
 
+    /**
+     * @param \ReflectionClass<object> $class
+     */
     #[\Override]
     public function listen(\ReflectionClass $class): void
     {

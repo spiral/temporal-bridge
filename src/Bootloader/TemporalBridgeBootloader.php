@@ -49,6 +49,9 @@ use Temporal\WorkerFactory as TemporalWorkerFactory;
  */
 class TemporalBridgeBootloader extends Bootloader
 {
+    /**
+     * @param ConfiguratorInterface<object> $config
+     */
     public function __construct(
         private readonly ConfiguratorInterface $config,
         private readonly FactoryInterface $factory,

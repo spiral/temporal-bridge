@@ -10,6 +10,7 @@ namespace Spiral\TemporalBridge\Declaration;
 final class DeclarationDto
 {
     /**
+     * @param \ReflectionClass<object> $class
      * @param non-empty-string|null $taskQueue Null takes the queues from #[AssignWorker] attributes.
      */
     public function __construct(
