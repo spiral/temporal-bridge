@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<files psalm-version="7.60.0@57fc321ab4ec379d9d70e04b6c1f090b0d508a09">
+  <file src="src/Bootloader/TemporalBridgeBootloader.php">
+    <DeprecatedInterface>
+      <code><![CDATA[DeclarationLocatorInterface::class]]></code>
+    </DeprecatedInterface>
+  </file>
+</files>

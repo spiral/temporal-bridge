@@ -32,14 +32,11 @@ final class Dispatcher implements DispatcherInterface
     public function serve(): void
     {
         // finds all available workflows, activity types and commands in a given directory
-        /** @var DeclarationRegistryInterface $declarationRegistry */
         $declarationRegistry = $this->container->get(DeclarationRegistryInterface::class);
         $declarations = $declarationRegistry->getDeclarationList();
 
         // factory initiates and runs task queue specific activity and workflow workers
-        /** @var WorkerFactoryInterface $factory */
         $factory = $this->container->get(WorkerFactoryInterface::class);
-        /** @var WorkersRegistryInterface $registry */
         $registry = $this->container->get(WorkersRegistryInterface::class);
 
         $hasDeclarations = false;
@@ -74,6 +71,9 @@ final class Dispatcher implements DispatcherInterface
         $factory->run();
     }
 
+    /**
+     * @param \ReflectionClass<object> $class
+     */
     private function makeActivity(\ReflectionClass $class): object
     {
         /**
